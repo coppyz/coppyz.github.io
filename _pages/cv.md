@@ -24,9 +24,9 @@ Research Experience
 
 Research Interests
 ======
-* Information Retrieval: dense and neural retrieval, ranking, and LLM-based search
-* Retrieval-Augmented Generation: grounded generation and knowledge-intensive LLM applications
-* Data Mining & Applied Machine Learning
+* Efficient Reasoning
+* Multimodal Intelligence
+* Information Retrieval
 
 Skills
 ======

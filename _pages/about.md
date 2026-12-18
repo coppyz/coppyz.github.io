@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I'm **Zike Zhou** (周子轲) — a first-year **PhD student in Computer Science** at [George Mason University](https://cs.gmu.edu/), advised by Prof. [Carlotta Domeniconi](https://people.cs.gmu.edu/~carlotta/). I received my B.S. in Computer Science from the [University of Wisconsin–Madison](https://www.wisc.edu/) in 2026.
+Hi, I'm **Zike Zhou** — a first-year **PhD student in Computer Science** at [George Mason University](https://cs.gmu.edu/), advised by Prof. [Carlotta Domeniconi](https://people.cs.gmu.edu/~carlotta/). I received my B.S. in Computer Science from the [University of Wisconsin–Madison](https://www.wisc.edu/) in 2026.
 
-My research interests lie at the intersection of **Information Retrieval (IR), Large Language Models (LLMs), and Data Mining**. I am particularly interested in how retrieval and LLMs can work together — building search and retrieval systems that help models find, rank, and ground their answers in the right information.
+I'm interested in how AI models find relevant evidence across text and images and adapt their reasoning to the difficulty of a question.
 
 ## News
 
@@ -19,9 +19,9 @@ My research interests lie at the intersection of **Information Retrieval (IR), L
 
 ## Research Interests
 
-- **Information Retrieval** — dense and neural retrieval, ranking, and LLM-based search
-- **Retrieval-Augmented Generation** — RAG, grounded generation, and knowledge-intensive LLM applications
-- **Data Mining & Applied Machine Learning** — extracting useful patterns from structured, textual, and real-world data
+- **Efficient Reasoning** — How can language models decide when additional reasoning is worth the computational cost?
+- **Multimodal Intelligence** — How can models combine visual and textual evidence, especially when the two disagree?
+- **Information Retrieval** — How can search systems find relevant evidence when a query and a document use different terminology?
 
 ## Get in Touch
 

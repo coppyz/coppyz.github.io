@@ -1,6 +1,6 @@
 # coppyz.github.io
 
-Personal academic website of **Zike Zhou** (周子轲), built with [Jekyll](https://jekyllrb.com/) and based on the [AcademicPages](https://github.com/academicpages/academicpages.github.io) theme.
+Personal academic website of **Zike Zhou**, built with [Jekyll](https://jekyllrb.com/) and based on the [AcademicPages](https://github.com/academicpages/academicpages.github.io) theme.
 
 Live site: [https://coppyz.github.io](https://coppyz.github.io)
 
